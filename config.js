@@ -81,6 +81,27 @@ window.CATALOGO_CONFIG = {
       "link": "https://convitespremium2022.github.io/Convites-Premium-Liz/"
     },
     {
+      "id": "tardezinha",
+      "categoria": "15 anos",
+      "titulo": "Tardezinha / Pool Party",
+      "imagem": "assets/tardezinha.webp",
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Tardezinha/"
+    },
+    {
+      "id": "moana",
+      "categoria": "15 anos",
+      "titulo": "Moana",
+      "imagem": "assets/moana.webp",
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Moana/"
+    },
+    {
+      "id": "a-bela-e-a-fera-1",
+      "categoria": "15 anos",
+      "titulo": "A Bela e a Fera",
+      "imagem": "assets/bela-e-a-fera.webp",
+      "link": "https://convitespremium2022.github.io/Convites-Premium-A-Bela-ea-Fera/"
+    },
+    {
       "id": "baile-mascara-azul",
       "categoria": "15 anos",
       "titulo": "Baile de mascara azul",
