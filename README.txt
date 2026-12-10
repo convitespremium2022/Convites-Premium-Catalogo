@@ -16,6 +16,9 @@ ADICIONAR NOVO CONVITE
    "link": URL HTTPS do convite publicado.
 4. Separe os objetos por vírgulas e salve. O filtro "Todos" mostrará todos automaticamente.
 
-Os 12 modelos originais foram preservados. O convite abre em outra aba; ao retornar, o cliente pode solicitar o modelo. O botão Peça o seu também abre o formulário diretamente.
+Os modelos originais foram preservados. O convite abre em outra aba; ao retornar, o cliente pode solicitar o modelo. O botão Peça o seu também abre o formulário diretamente.
 O formulário envia modelo, nome, idade (quando aplicável), data, horário e tema pelo WhatsApp, sem preços ou adicionais. O cliente confirma o envio no WhatsApp.
 Número comercial configurado: 5588994897535. Confira antes de publicar.
+
+CARD PERSONALIZADO
+O card de personalização é inserido automaticamente após os modelos de cada filtro. Não cadastre esse card em config.js. Para trocar a arte, substitua assets/convite-personalizado.webp. A imagem e o botão abrem o formulário de pedido personalizado.

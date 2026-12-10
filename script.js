@@ -22,6 +22,17 @@ function renderCards(){
   const orderBtn=document.createElement('button');orderBtn.type='button';orderBtn.className='model-order';orderBtn.textContent='Peça o seu ↗';orderBtn.addEventListener('click',e=>{e.stopPropagation();selected=m;order()});
   const wrap=document.createElement('div');wrap.className='card-wrap';wrap.append(b,orderBtn);n.append(wrap);
  }
+ // Card fixo, sempre após os modelos da categoria selecionada.
+ const wrap=document.createElement('div');wrap.className='card-wrap';
+ const b=document.createElement('button');b.type='button';b.className='card';
+ const t=document.createElement('div');t.className='thumb';
+ const img=document.createElement('img');img.src='assets/convite-personalizado.webp';img.alt='Não encontrou seu tema? Solicite um convite personalizado do zero.';img.loading='lazy';t.append(img);
+ const title=document.createElement('h3');title.textContent='Convite personalizado';
+ const cat=document.createElement('p');cat.textContent='Qualquer tema';
+ const customOrder=()=>{selected=null;order()};
+ b.append(t,title,cat);b.onclick=customOrder;
+ const orderBtn=document.createElement('button');orderBtn.type='button';orderBtn.className='model-order';orderBtn.textContent='Personalize o seu ↗';orderBtn.onclick=customOrder;
+ wrap.append(b,orderBtn);n.append(wrap);
 }
 function show(id){$(id).hidden=false;document.body.style.overflow='hidden'}
 function hide(id){$(id).hidden=true;if($('returnPrompt').hidden&&$('order').hidden)document.body.style.overflow=''}
