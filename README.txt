@@ -22,3 +22,5 @@ Número comercial configurado: 5588994897535. Confira antes de publicar.
 
 CARD PERSONALIZADO
 O card de personalização é inserido automaticamente após os modelos de cada filtro. Não cadastre esse card em config.js. Para trocar a arte, substitua assets/convite-personalizado.webp. A imagem e o botão abrem o formulário de pedido personalizado.
+
+Fluxo de visualização: o botão Peça já o seu aparece individualmente após o retorno da demonstração, durante a visita atual. O card personalizado continua sempre por último.
