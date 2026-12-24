@@ -49,28 +49,28 @@ window.CATALOGO_CONFIG = {
       "id": "flores-lilas-prata",
       "categoria": "15 anos",
       "titulo": "Flores lilás e prata",
-      "imagem": "assets/flores-lilas-prata.webp",
+      "imagem": "assets/branco-sem-tema.webp",
       "link": "https://convitespremium2022.github.io/Convites-Premium-Lilas/"
     },
     {
       "id": "alice",
       "categoria": "15 anos",
       "titulo": "Alice no País das Maravilhas",
-      "imagem": "assets/alice.webp",
+      "imagem": "assets/quinze-alice.webp",
       "link": "https://convitespremium2022.github.io/Convites-Premium-Alice/"
     },
     {
       "id": "mundo-doce",
       "categoria": "Infantil",
       "titulo": "Mundo doce",
-      "imagem": "assets/mundo-doce.webp",
+      "imagem": "assets/doce.webp",
       "link": "https://convitespremium2022.github.io/Convites-Premium-Doce/"
     },
     {
       "id": "lilas-preto",
       "categoria": "15 anos",
       "titulo": "Lilás e preto",
-      "imagem": "assets/lilas-preto.webp",
+      "imagem": "assets/XV-lilas-preto.webp",
       "link": "https://convitespremium2022.github.io/Convites-Premium-Lilas-Preto/"
     },
     {
@@ -98,14 +98,14 @@ window.CATALOGO_CONFIG = {
       "id": "bela-fera",
       "categoria": "15 anos",
       "titulo": "A Bela e a Fera",
-      "imagem": "assets/bela-fera.webp",
+      "imagem": "assets/bela-e-a-fera.webp",
       "link": "https://convitespremium2022.github.io/Convites-Premium-Bela-Fera/"
     },
     {
       "id": "baile-mascara-azul",
       "categoria": "15 anos",
       "titulo": "Baile de mascara azul",
-      "imagem": "assets/baile-mascara-azul.webp",
+      "imagem": "assets/mascara-azul.webp",
       "link": "https://convitespremium2022.github.io/Convites-Premium-Baile-Mascara/"
     },
     {
