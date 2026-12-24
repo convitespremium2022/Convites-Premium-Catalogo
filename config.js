@@ -43,42 +43,42 @@ window.CATALOGO_CONFIG = {
       "categoria": "15 anos",
       "titulo": "Borboletas lilás",
       "imagem": "assets/borboletas-lilas.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Borboletas/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Maria-Eduarda/"
     },
     {
       "id": "flores-lilas-prata",
       "categoria": "15 anos",
       "titulo": "Flores lilás e prata",
       "imagem": "assets/branco-sem-tema.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Lilas/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Giovana/"
     },
     {
       "id": "alice",
       "categoria": "15 anos",
       "titulo": "Alice no País das Maravilhas",
       "imagem": "assets/quinze-alice.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Alice/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Alice-no-pais-das-maravilhas/"
     },
     {
       "id": "mundo-doce",
       "categoria": "Infantil",
       "titulo": "Mundo doce",
       "imagem": "assets/doce.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Doce/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Eloah/"
     },
     {
       "id": "lilas-preto",
       "categoria": "15 anos",
       "titulo": "Lilás e preto",
       "imagem": "assets/XV-lilas-preto.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Lilas-Preto/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Carol/"
     },
     {
       "id": "moranguinho",
       "categoria": "Infantil",
       "titulo": "Moranguinho",
       "imagem": "assets/moranguinho.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Moranguinho/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Liz/"
     },
     {
       "id": "tardezinha",
@@ -99,14 +99,14 @@ window.CATALOGO_CONFIG = {
       "categoria": "15 anos",
       "titulo": "A Bela e a Fera",
       "imagem": "assets/bela-e-a-fera.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Bela-Fera/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-A-Bela-ea-Fera/"
     },
     {
       "id": "baile-mascara-azul",
       "categoria": "15 anos",
       "titulo": "Baile de mascara azul",
       "imagem": "assets/mascara-azul.webp",
-      "link": "https://convitespremium2022.github.io/Convites-Premium-Baile-Mascara/"
+      "link": "https://convitespremium2022.github.io/Convites-Premium-Yasmin-Luiza/"
     },
     {
       "id": "maria-evelyn",
