@@ -112,84 +112,84 @@ window.CATALOGO_CONFIG = {
       "id": "maria-evelyn",
       "categoria": "15 anos",
       "titulo": "Noite dourada",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Maria-Evelyn/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Maria-Evelyn/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Maria-Evelyn/"
     },
     {
       "id": "yasmin-gabrielli",
       "categoria": "15 anos",
       "titulo": "Princesa azul",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Yasmin-Gabrielli/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Yasmin-Gabrielli/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Yasmin-Gabrielli/"
     },
     {
       "id": "isabela-fundo-do-mar",
       "categoria": "15 anos",
       "titulo": "Fundo do mar azul",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Isabela/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Isabela/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Isabela/"
     },
     {
       "id": "antonella-1-aninho",
       "categoria": "Infantil",
       "titulo": "Jardim das rosas - 1 aninho",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Antonella/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Antonella/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Antonella/"
     },
     {
       "id": "lara-fernanda-tropical",
       "categoria": "15 anos",
       "titulo": "Tropical rosa",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Lara-Fernanda/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Lara-Fernanda/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Lara-Fernanda/"
     },
     {
       "id": "adrielly-azul-royal",
       "categoria": "15 anos",
       "titulo": "Azul royal e prata",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Adrielly/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Adrielly/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Adrielly/"
     },
     {
       "id": "leticia-azul-prata",
       "categoria": "15 anos",
       "titulo": "Azul e prata floral",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Leticia-15/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Leticia-15/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Leticia-15/"
     },
     {
       "id": "fernanda-vermelho",
       "categoria": "15 anos",
       "titulo": "Vermelho e dourado",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Fernanda/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Fernanda/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Fernanda/"
     },
     {
       "id": "lisandra-praia",
       "categoria": "15 anos",
       "titulo": "Praia tropical",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Lisandra/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Lisandra/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Lisandra/"
     },
     {
       "id": "milena-lilas",
       "categoria": "15 anos",
       "titulo": "Lilás encantado",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Milena-15/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Milena-15/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Milena-15/"
     },
     {
       "id": "maria-cecilia-borboletas",
       "categoria": "15 anos",
       "titulo": "Borboletas roxas",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Maria-Cecilia-15/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Maria-Cecilia-15/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Maria-Cecilia-15/"
     },
     {
       "id": "manu-noite-estrelada",
       "categoria": "15 anos",
       "titulo": "Noite estrelada",
-      "imagem": "https://convitespremium2022.github.io/convites-premium-Manu/assets/principal.webp",
+      "imagem": "https://convitespremium2022.github.io/convites-premium-Manu/assets/opening.webp",
       "link": "https://convitespremium2022.github.io/convites-premium-Manu/"
     }
   ]
