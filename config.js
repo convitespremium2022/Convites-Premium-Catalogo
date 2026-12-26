@@ -201,6 +201,9 @@ window.CATALOGO_CONFIG = {
     {"id": "ana-carolina-15", "categoria": "15 anos", "titulo": "País das Maravilhas com portal azul", "imagem": "https://convitespremium2022.github.io/convites-premium-Ana-Carolina/assets/opening.webp", "link": "https://convitespremium2022.github.io/convites-premium-Ana-Carolina/"},
     {"id": "ana-cecilia-15", "categoria": "15 anos", "titulo": "Rosa claro e dourado com borboleta", "imagem": "https://convitespremium2022.github.io/convites-premium-Ana-Cecilia/assets/opening.webp", "link": "https://convitespremium2022.github.io/convites-premium-Ana-Cecilia/"},
     {"id": "ana-clara", "categoria": "15 anos", "titulo": "Vermelho bordô e prata com rubi", "imagem": "https://convitespremium2022.github.io/convites-premium-Ana-Clara/assets/opening.webp", "link": "https://convitespremium2022.github.io/convites-premium-Ana-Clara/"},
-    {"id": "ana-clara-15", "categoria": "15 anos", "titulo": "Rosa com laço e coroa dourada", "imagem": "https://convitespremium2022.github.io/convites-premium-Ana-Clara-15/assets/opening.webp", "link": "https://convitespremium2022.github.io/convites-premium-Ana-Clara-15/"}
+    {"id": "ana-clara-15", "categoria": "15 anos", "titulo": "Rosa com laço e coroa dourada", "imagem": "https://convitespremium2022.github.io/convites-premium-Ana-Clara-15/assets/opening.webp", "link": "https://convitespremium2022.github.io/convites-premium-Ana-Clara-15/"
+  
+    {"id": "ana-clara-15-2", "categoria": "15 anos", "titulo": "Lilás com borboletas e rosas", "imagem": "https://convitespremium2022.github.io/convites-premium-Ana-Clara_15/assets/opening.webp", "link": "https://convitespremium2022.github.io/convites-premium-Ana-Clara_15/"},
+    {"id": "ana-julia-15", "categoria": "15 anos", "titulo": "Preto e prata com coroa", "imagem": "https://convitespremium2022.github.io/convites-premium-Ana-Julia/assets/opening.webp", "link": "https://convitespremium2022.github.io/convites-premium-Ana-Julia/"}
   ]
 };
